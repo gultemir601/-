@@ -1,0 +1,6 @@
+{
+  "name": "Smart Alarm",
+  "description": "Нативный умный будильник с плавным нарастанием звука и световым сигналом фонарика.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

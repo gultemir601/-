@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">Smart Alarm</string>
+    <string name="alarm_channel_name">Сигналы будильника</string>
+    <string name="alarm_channel_description">Уведомления и управление активным будильником</string>
+    <string name="alarm_ringing_title">Будильник</string>
+    <string name="alarm_ringing_subtitle">Время просыпаться</string>
+    <string name="alarm_action_stop">Остановить</string>
+    <string name="alarm_action_snooze">Отложить на 5 минут</string>
+    <string name="alarm_default_sound">Стандартный сигнал будильника</string>
+    <string name="alarm_snoozed_until">Отложен до %1$s</string>
+    <string name="alarm_status_enabled">Включён</string>
+    <string name="alarm_status_disabled">Выключен</string>
+    <string name="alarm_empty_title">Будильник не установлен</string>
+    <string name="alarm_empty_subtitle">Выберите время подъёма, настройте плавный звук и световой сигнал фонарика.</string>
+    <string name="alarm_create_button">Установить будильник</string>
+    <string name="alarm_add_button">Добавить</string>
+    <string name="alarm_delete_cd">Удалить будильник</string>
+    <string name="alarm_toggle_cd">Переключить будильник</string>
+    <string name="alarm_test_button">Тест</string>
+    <string name="section_sound_title">Звук и громкость</string>
+    <string name="section_light_title">Световой сигнал</string>
+    <string name="pick_audio_button">Выбрать аудио</string>
+    <string name="reset_audio_cd">Сбросить на стандартный сигнал</string>
+    <string name="gradual_volume_label">Плавное нарастание громкости</string>
+    <string name="flashlight_enable_label">Включать фонарик</string>
+    <string name="flashlight_mode_steady">Постоянный</string>
+    <string name="flashlight_mode_blinking">Мигающий</string>
+    <string name="flashlight_gradual_label">Плавное увеличение яркости</string>
+</resources>
